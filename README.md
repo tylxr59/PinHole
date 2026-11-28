@@ -123,6 +123,7 @@ http://camera.local/snapshot.jpg
 
 ## 🩺 Troubleshooting
 
+- **Network permission**: PinHole needs **Internet** access to load snapshots, or **Local network** for cameras on your home network. The Pebble app asks when you install PinHole; if you declined, allow it on PinHole's page in the Pebble app.
 - **SET BASE URL**: a provider base URL is empty.
 - **SET SNAPSHOT URL**: a custom snapshot URL is empty.
 - **ADD CAMERAS**: no cameras have both a display name and source value.
